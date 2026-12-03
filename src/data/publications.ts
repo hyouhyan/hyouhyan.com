@@ -48,6 +48,7 @@ export const publications: Publication[] = [
     title: 'Unified Host and Network-Based Mobility across and NAT Boundaries in CYPHONIC',
     venue: '2026 IEEE 36th International Telecommunication Networks and Applications Conference (ITNAC) - Full papers',
     date: '2026, Nov',
+    awards: ['Highly Commended Paper Award'],
   },
   {
     tags: ['国際会議', '査読あり'],
