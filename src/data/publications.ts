@@ -45,7 +45,7 @@ export interface Publication {
 export const publications: Publication[] = [
   {
     tags: ['国際会議', '査読あり'],
-    title: 'Unified Host and Network-Based Mobility across and NAT Boundaries in CYPHONIC',
+    title: 'Unified Host- and Network-Based Mobility across IPv4/IPv6 and NAT Boundaries in CYPHONIC',
     venue: '2026 IEEE 36th International Telecommunication Networks and Applications Conference (ITNAC) - Full papers',
     date: '2026, Nov',
     awards: ['Highly Commended Paper Award'],
