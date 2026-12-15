@@ -7,12 +7,6 @@ export interface Work {
 
 export const works: Work[] = [
   {
-    url: 'https://himehina.hyouhyan.com',
-    img: '/img/project/himehina_lyric_lab.png',
-    title: 'Himehina Lyric Lab',
-    description: 'HIMEHINAの非公式歌詞まとめサイト',
-  },
-  {
     url: 'https://aitplus.hyouhyan.com',
     img: '/img/project/aitplus.webp',
     title: 'AIT Plus',
